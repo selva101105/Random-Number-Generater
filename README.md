@@ -19,4 +19,4 @@ src/
 package.json
 package-lock.json
 
-Live demo:
+Live demo: https://random-number-generater-lyart.vercel.app/
